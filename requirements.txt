@@ -1,0 +1,17 @@
+# Runtime dependencies for code/amblyopia_analysis and code/run_demo.py.
+# Lower bounds are the versions the synthetic demo was run with (Python 3.11).
+numpy>=2.1
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.9
+
+# Optional: only needed for the CatBoost comparator (models.make_estimator("catboost")).
+# The synthetic demo does not use it.
+# catboost>=1.2
+
+# Optional: only needed to read .xlsx input with schema.load_table (use xlrd for .xls).
+# CSV input, the demo and the tests do not need it.
+# openpyxl>=3.1
+
+# Not needed for the demo: the live GPT path (gpt.submit) uses only the Python
+# standard library and runs only with allow_network=True and OPENAI_API_KEY set.
