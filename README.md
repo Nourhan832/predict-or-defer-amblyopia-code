@@ -1,5 +1,7 @@
 # Predict-or-defer amblyopia: analysis code
 
+![Animated illustration of the Predict or Defer workflow](assets/workflow-banner.svg)
+
 This repository holds the publicly available analysis code for the 255-patient revision of the
 predict-or-defer amblyopia study. It is a cleaned-up Python version of the original analysis:
 predict-or-defer gating of a Random Forest (RF) with GPT votes, risk–coverage and AURC,
@@ -301,8 +303,7 @@ normalized AURC is undefined (NaN).
 ## Data and code availability
 
 The clinical records are restricted (AUBMC) and are not included. This repository is the study's
-publicly available analysis code: it contains code, synthetic-data tests and a synthetic demo
-only. There are no patient-level records, study results or figures, trained models, GPT prompts
+publicly available analysis code: it contains code, synthetic-data tests and a synthetic demo, and an illustrative workflow banner. There are no patient-level records, study results or figures, trained models, GPT prompts
 with patient content, GPT replies, or API keys.
 
 Demo and test outputs are written outside version control (`demo_output/` and `*.csv`/`*.png`
